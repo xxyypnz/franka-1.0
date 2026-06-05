@@ -1,0 +1,26 @@
+[1.362s] Invoking command in '/home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit': PYTHONPATH=/home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/build --no-deps symlink_data
+[1.976s] running develop
+[2.327s] running egg_info
+[2.327s] creating anygrasp_fr3_moveit.egg-info
+[2.327s] writing anygrasp_fr3_moveit.egg-info/PKG-INFO
+[2.327s] writing dependency_links to anygrasp_fr3_moveit.egg-info/dependency_links.txt
+[2.328s] writing requirements to anygrasp_fr3_moveit.egg-info/requires.txt
+[2.328s] writing top-level names to anygrasp_fr3_moveit.egg-info/top_level.txt
+[2.328s] writing manifest file 'anygrasp_fr3_moveit.egg-info/SOURCES.txt'
+[2.329s] reading manifest file 'anygrasp_fr3_moveit.egg-info/SOURCES.txt'
+[2.329s] writing manifest file 'anygrasp_fr3_moveit.egg-info/SOURCES.txt'
+[2.335s] running build_ext
+[2.335s] Creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/lib/python3.10/site-packages/anygrasp-fr3-moveit.egg-link (link to .)
+[2.335s] 
+[2.336s] Installed /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit
+[2.336s] running symlink_data
+[2.336s] creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share
+[2.336s] creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/ament_index
+[2.336s] creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/ament_index/resource_index
+[2.336s] creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/ament_index/resource_index/packages
+[2.336s] symbolically linking /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/resource/anygrasp_fr3_moveit -> /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/ament_index/resource_index/packages
+[2.336s] creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/anygrasp_fr3_moveit
+[2.336s] symbolically linking /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/package.xml -> /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/anygrasp_fr3_moveit
+[2.336s] creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/anygrasp_fr3_moveit/launch
+[2.336s] symbolically linking /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/launch/moveit_user_flange.launch.py -> /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/anygrasp_fr3_moveit/launch
+[2.368s] Invoked command in '/home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit' returned '0': PYTHONPATH=/home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/build --no-deps symlink_data

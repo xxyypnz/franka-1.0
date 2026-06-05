@@ -1,0 +1,124 @@
+# AnyGrasp 真机控制配置
+# ─────────────────────────────────────────────────────────────────────────────
+
+# RealSense D435i ROS2 话题名
+camera:
+  color_topic:      "/camera/camera/color/image_raw"
+  depth_topic:      "/camera/camera/depth/image_rect_raw"
+  color_info_topic: "/camera/camera/color/camera_info"
+  depth_info_topic: "/camera/camera/depth/camera_info"
+  # uint16 深度：米 = raw * depth_scale（默认 0.001）。若点云整体偏近/偏远可微调如 0.00098~1.002×
+  depth_scale: 0.001
+  min_depth:   0.05    # 最小有效深度，米
+  max_depth:   1.50    # 最大有效深度，米
+
+# 手眼标定：T_ee_cam（这里的 ee 建议与 robot.ee_frame 保持一致）
+# 当前推荐直接使用 fr3_hand_tcp：p_ee = T_ee_cam @ p_cam
+# 重新完成 fr3_hand_tcp 版本手眼标定后，请把下面矩阵替换成新的结果。
+hand_eye_calibration:
+  T_ee_cam:
+    - - 0.018495
+      - -0.999643
+      - -0.01926
+      - 0.068565
+    - - 0.999813
+      - 0.0186
+      - -0.005252
+      - -0.02976
+    - - 0.005609
+      - -0.019159
+      - 0.999801
+      - -0.030451
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+
+  T_ee_cam_old_v6:
+  - [0.019445338612946506, -0.9998010700008405, 0.004438381619693892, 0.043473060569597995]
+  - [0.9998103136908906, 0.01945003022917524, 0.0010163470897701157, -0.0382998261843312]
+  - [-0.001102471564516064, 0.004417776506157171, 0.9999896338498668, -0.04028598256734591]
+  - [0.0, 0.0, 0.0, 1.0]
+
+
+  T_ee_cam_old_v5: # 从此ee改为fr3_hand_tcp后，新的手眼标定结果，使用对称的棋格板标定
+  - [0.22249, -0.960766, -0.165611, 0.033977]
+  - [0.957868, 0.247063, -0.146451, -0.026099]
+  - [0.181622, -0.12605, 0.975256, 0.064336]
+  - [0.0, 0.0, 0.0, 1.0]
+  T_ee_cam_old_v4: # ee为fr3_link8时的旧手眼标定结果，使用打印的ChArUco纸标定
+  - [-0.6379833124717209, 0.7700464509815037, 0.0023992370456486, 0.05863558842435075]
+  - [-0.7700470809852733, -0.6379864928506866, 0.0008532327588182537, 0.016176182973593058]
+  - [0.0021877096860599466, -0.001303177221813181, 0.9999967578224731, 0.09794759354832233]
+  - [0.0, 0.0, 0.0, 1.0]
+  use_inverse: false   # 若标定工具输出 T_cam_ee 则改为 true
+
+# AnyGrasp 推理参数
+grasp:
+  # 相机坐标系下的工作空间过滤（传给 anygrasp.get_grasp 的 lims）
+  # [xmin, xmax, ymin, ymax, zmin, zmax]，单位米
+  # x: 相机坐标系水平方向；y: 竖直方向（下为正）；z: 深度方向
+  workspace_cam: [-0.40, 0.40, -0.40, 0.40, 0.05, 1.20]
+
+  max_gripper_width: 0.08   # 最大夹爪宽度，米
+  zmq_port: 5560            # anygrasp_server.py 监听端口
+  zmq_timeout_ms: 30000     # ZMQ 请求超时，毫秒
+  top_k: 2                  # 打印并展示前 k 个抓取供确认
+
+  # 接近方向过滤：只保留接近方向与竖直向下偏差不超过此角度的抓取（基座系）
+  # 0° = 严格竖直，90° = 不过滤；对于桌面物体建议 30~45°
+  max_approach_tilt_deg: 120
+
+  # 抓取执行参数
+  pre_grasp_offset: 0.15    # 预抓取位置沿接近方向后退距离，米（需足够大确保安全高度）
+  lift_height:      0.15    # 抓取后提升高度，米
+  grasp_width:      0.00    # 闭夹目标宽度（0=完全夹紧），米
+  grasp_force:      30.0    # 夹持力，N
+
+  # 基座系 (fr3_link0) 下对「变换后的抓取 TCP 位置」做平移微调 [dx, dy, dz]，单位米。
+  # 用于经验排查：手眼/深度有系统性偏差时，先小幅扫 dx、dy、dz 看哪轴能改善再回头改标定。
+  # 注意：robot.tcp_offset 在 TF 能查到 fr3_link8→fr3_hand_tcp 时不会参与执行，改它几乎无效。
+  grasp_position_correction_base: [0.0, 0.0, 0.0]
+
+# 机器人基座系下的工作空间过滤（变换后再次过滤）
+workspace_base:
+  x_min: 0.10
+  x_max: 0.85
+  y_min: -0.55
+  y_max:  0.55
+  z_min:  0.03
+  z_max:  0.80
+
+# 机器人参数
+robot:
+  robot_ip:            "172.16.0.2"
+  # 与 MoveIt / 工作空间 workspace_base 一致的基座帧（通常为 fr3_link0）
+  base_frame:          "fr3_link0"
+  ee_frame:            "fr3_hand_tcp"
+  # 可选：仅用于 TF 查询 T_base_ee 时的「基座帧」顺序；若 launch 里根是 base/world 可写：
+  # base_frame_tf_candidates: ["base", "world", "fr3_link0"]
+  move_group:          "fr3_arm"
+  velocity_scaling:     0.05   # 速度缩放比例（5% 全速，安全优先）
+  acceleration_scaling: 0.05
+
+  # AnyGrasp 输出的位姿是「夹爪 TCP」——在 Franka URDF 里通常对应 fr3_hand_tcp。
+  # fr3_link8 与 fr3_hand_tcp 之间除平移外常有固定旋转；若只用 tcp_offset 沿 Z 平移位置、
+  # 却沿用 TCP 的旋转矩阵去约束 link8，会在 RViz 里看到 TCP 与目标差约 45°（绕接近轴）。
+  # 优先从 TF 读取 T_link8_tcp 计算：T_base_link8 = T_base_tcp @ inv(T_link8_tcp)。
+  tcp_frame: fr3_hand_tcp
+
+  # 仅当 TF 查询 fr3_link8→tcp_frame 失败时，execute_grasp 才用此标量沿接近方向回退。
+  # TF 正常时位姿由 URDF/TF 决定，改 tcp_offset 对抓取点几乎无影响。
+  tcp_offset: 0.10
+
+  # 预抓取最低安全高度（fr3_link8 低于此值时拒绝执行该抓取，单位米）
+  # Franka 在此姿态下 fr3_link8 < 0.30m 时机械臂会折叠过低，camera 和夹爪易碰桌面
+  min_pregrasp_link8_z: 0.08
+
+  # Home 关节角（弧度），FR3 默认
+  home_joints: [0.0, -0.785, 0.0, -2.356, 0.0, 1.571, 0.785]
+
+  # 手眼变换 T_base_cam = T_base_ee @ T_ee_cam 里，T_base_ee 从哪来：
+  # false（推荐）：只用 TF 的 base_frame→ee_frame，与当前相对 fr3_hand_tcp 的 T_ee_cam 一致。
+  # true：用驱动话题 current_pose 覆盖（仅当你确认该位姿就是 ee_frame 且 TF 异常时再开）。
+  use_current_pose_for_hand_eye_transform: false

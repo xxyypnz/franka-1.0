@@ -1,0 +1,10 @@
+safety:
+  # 速度缩放上限（相对 MoveIt 最大速度/加速度，范围 0~1）
+  # 实际运行值 = min(camera.yaml中的robot速度参数, 这里的上限)
+  motion_limits:
+    max_velocity_scaling: 0.04
+    max_acceleration_scaling: 0.04
+
+  # 抓取接近阶段的慢速上限（笛卡尔直线规划，确保走直线不绕路）
+  approach_limits:
+    max_velocity_scaling: 0.04

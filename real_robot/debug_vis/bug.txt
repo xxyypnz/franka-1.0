@@ -1,0 +1,326 @@
+xzl@XY-2-2080TI:/home/data/xzl/anygrasp_sdk$ ros2 launch franka_fr3_moveit_config moveit.launch.py robot_ip:=172.16.0.2
+[INFO] [launch]: All log files can be found below /home/xzl/.ros/log/2026-03-26-13-09-02-698600-XY-2-2080TI-8107
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rviz2-1]: process started with pid [8213]
+[INFO] [robot_state_publisher-2]: process started with pid [8215]
+[INFO] [move_group-3]: process started with pid [8217]
+[INFO] [ros2_control_node-4]: process started with pid [8219]
+[INFO] [joint_state_publisher-5]: process started with pid [8221]
+[INFO] [spawner-6]: process started with pid [8223]
+[INFO] [franka_gripper_node-7]: process started with pid [8225]
+[INFO] [ros2-8]: process started with pid [8227]
+[INFO] [ros2-9]: process started with pid [8229]
+[franka_gripper_node-7] [INFO] [1774501745.660872537] [franka_gripper]: Trying to establish a connection with the gripper
+[franka_gripper_node-7] [INFO] [1774501745.661908362] [franka_gripper]: Connected to gripper
+[move_group-3] [WARN] [1774501745.691442618] [move_group.move_group]: Falling back to using the the move_group node namespace (deprecated behavior).
+[ros2_control_node-4] [WARN] [1774501745.756830634] [controller_manager]: [Deprecated] Passing the robot description parameter directly to the control_manager node is deprecated. Use '~/robot_description' topic from 'robot_state_publisher' instead.
+[ros2_control_node-4] text not specified in the prefix tag
+[ros2_control_node-4] text not specified in the arm_prefix tag
+[ros2_control_node-4] [INFO] [1774501745.757591876] [resource_manager]: Loading hardware 'FrankaHardwareInterface' 
+[move_group-3] [INFO] [1774501745.760376507] [moveit_rdf_loader.rdf_loader]: Loaded robot model in 0.0687789 seconds
+[move_group-3] [INFO] [1774501745.760408321] [moveit_robot_model.robot_model]: Loading robot model 'fr3'...
+[robot_state_publisher-2] [INFO] [1774501745.768546559] [robot_state_publisher]: got segment base
+[robot_state_publisher-2] [INFO] [1774501745.768667558] [robot_state_publisher]: got segment fr3_hand
+[robot_state_publisher-2] [INFO] [1774501745.768680489] [robot_state_publisher]: got segment fr3_hand_tcp
+[robot_state_publisher-2] [INFO] [1774501745.768690490] [robot_state_publisher]: got segment fr3_leftfinger
+[robot_state_publisher-2] [INFO] [1774501745.768700302] [robot_state_publisher]: got segment fr3_link0
+[robot_state_publisher-2] [INFO] [1774501745.768709871] [robot_state_publisher]: got segment fr3_link1
+[robot_state_publisher-2] [INFO] [1774501745.768719295] [robot_state_publisher]: got segment fr3_link2
+[robot_state_publisher-2] [INFO] [1774501745.768728762] [robot_state_publisher]: got segment fr3_link3
+[robot_state_publisher-2] [INFO] [1774501745.768738198] [robot_state_publisher]: got segment fr3_link4
+[robot_state_publisher-2] [INFO] [1774501745.768747767] [robot_state_publisher]: got segment fr3_link5
+[robot_state_publisher-2] [INFO] [1774501745.768757223] [robot_state_publisher]: got segment fr3_link6
+[robot_state_publisher-2] [INFO] [1774501745.768766688] [robot_state_publisher]: got segment fr3_link7
+[robot_state_publisher-2] [INFO] [1774501745.768776194] [robot_state_publisher]: got segment fr3_link8
+[robot_state_publisher-2] [INFO] [1774501745.768785603] [robot_state_publisher]: got segment fr3_rightfinger
+[ros2_control_node-4] [INFO] [1774501745.773682552] [resource_manager]: Initialize hardware 'FrankaHardwareInterface' 
+[ros2_control_node-4] [INFO] [1774501745.773806739] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[ros2_control_node-4] [INFO] [1774501745.773816101] [FrankaHardwareInterface]: Connecting to robot at "172.16.0.2" ...
+[ros2_control_node-4] [INFO] [1774501745.789436078] [FrankaHardwareInterface]: Successfully connected to robot
+[ros2_control_node-4] [INFO] [1774501745.796842128] [service_server]: Service started
+[move_group-3] [INFO] [1774501745.830339991] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-3] [INFO] [1774501745.830466180] [moveit.ros_planning_interface.moveit_cpp]: Listening to 'joint_states' for joint states
+[move_group-3] [INFO] [1774501745.831072318] [moveit_ros.current_state_monitor]: Listening to joint states on topic 'joint_states'
+[move_group-3] [INFO] [1774501745.831434292] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to '/attached_collision_object' for attached collision objects
+[move_group-3] [INFO] [1774501745.831451632] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Starting planning scene monitor
+[move_group-3] [INFO] [1774501745.831685622] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to '/planning_scene'
+[move_group-3] [INFO] [1774501745.831699665] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Starting world geometry update monitor for collision objects, attached objects, octomap updates.
+[move_group-3] [INFO] [1774501745.831959217] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to 'collision_object'
+[move_group-3] [INFO] [1774501745.832256328] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to 'planning_scene_world' for planning scene world geometry
+[move_group-3] [WARN] [1774501745.836166092] [moveit.ros.occupancy_map_monitor.middleware_handle]: Resolution not specified for Octomap. Assuming resolution = 0.1 instead
+[move_group-3] [ERROR] [1774501745.836191471] [moveit.ros.occupancy_map_monitor.middleware_handle]: No 3D sensor plugin(s) defined for octomap updates
+[move_group-3] [INFO] [1774501745.837676257] [moveit.ros_planning_interface.moveit_cpp]: Loading planning pipeline 'move_group'
+[move_group-3] [INFO] [1774501745.866564468] [moveit.ros_planning.planning_pipeline]: Using planning interface 'OMPL'
+[move_group-3] [INFO] [1774501745.876761013] [moveit_ros.add_time_optimal_parameterization]: Param 'move_group.path_tolerance' was not set. Using default value: 0.100000
+[move_group-3] [INFO] [1774501745.876792388] [moveit_ros.add_time_optimal_parameterization]: Param 'move_group.resample_dt' was not set. Using default value: 0.100000
+[move_group-3] [INFO] [1774501745.876802244] [moveit_ros.add_time_optimal_parameterization]: Param 'move_group.min_angle_change' was not set. Using default value: 0.001000
+[move_group-3] [INFO] [1774501745.876843660] [moveit_ros.fix_workspace_bounds]: Param 'move_group.default_workspace_bounds' was not set. Using default value: 10.000000
+[move_group-3] [INFO] [1774501745.876874108] [moveit_ros.fix_start_state_bounds]: Param 'move_group.start_state_max_bounds_error' was set to 0.100000
+[move_group-3] [INFO] [1774501745.876884019] [moveit_ros.fix_start_state_bounds]: Param 'move_group.start_state_max_dt' was not set. Using default value: 0.500000
+[move_group-3] [INFO] [1774501745.877093747] [moveit_ros.fix_start_state_collision]: Param 'move_group.start_state_max_dt' was not set. Using default value: 0.500000
+[move_group-3] [INFO] [1774501745.877100588] [moveit_ros.fix_start_state_collision]: Param 'move_group.jiggle_fraction' was not set. Using default value: 0.020000
+[move_group-3] [INFO] [1774501745.877105898] [moveit_ros.fix_start_state_collision]: Param 'move_group.max_sampling_attempts' was not set. Using default value: 100
+[move_group-3] [INFO] [1774501745.877116086] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Add Time Optimal Parameterization'
+[move_group-3] [INFO] [1774501745.877120435] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Resolve constraint frames to robot links'
+[move_group-3] [INFO] [1774501745.877123704] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Workspace Bounds'
+[move_group-3] [INFO] [1774501745.877127081] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Bounds'
+[move_group-3] [INFO] [1774501745.877130168] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State In Collision'
+[move_group-3] [INFO] [1774501745.877149658] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Path Constraints'
+[ros2_control_node-4] [INFO] [1774501745.906653620] [action_server]: Action server started
+[ros2_control_node-4] [INFO] [1774501745.906711407] [resource_manager]: Successful initialization of hardware 'FrankaHardwareInterface'
+[ros2_control_node-4] [INFO] [1774501745.906779233] [FrankaHardwareInterface]: Register joint-based command interfaces
+[ros2_control_node-4] [INFO] [1774501745.906787527] [FrankaHardwareInterface]: Registering command interface: fr3_joint1 for command interface position with index 0
+[ros2_control_node-4] [INFO] [1774501745.906795471] [FrankaHardwareInterface]: Registering command interface: fr3_joint1 for command interface velocity with index 0
+[ros2_control_node-4] [INFO] [1774501745.906802552] [FrankaHardwareInterface]: Registering command interface: fr3_joint1 for command interface effort with index 0
+[ros2_control_node-4] [INFO] [1774501745.906809760] [FrankaHardwareInterface]: Registering command interface: fr3_joint2 for command interface position with index 1
+[ros2_control_node-4] [INFO] [1774501745.906816593] [FrankaHardwareInterface]: Registering command interface: fr3_joint2 for command interface velocity with index 1
+[ros2_control_node-4] [INFO] [1774501745.906823441] [FrankaHardwareInterface]: Registering command interface: fr3_joint2 for command interface effort with index 1
+[ros2_control_node-4] [INFO] [1774501745.906830359] [FrankaHardwareInterface]: Registering command interface: fr3_joint3 for command interface position with index 2
+[ros2_control_node-4] [INFO] [1774501745.906840132] [FrankaHardwareInterface]: Registering command interface: fr3_joint3 for command interface velocity with index 2
+[ros2_control_node-4] [INFO] [1774501745.906846909] [FrankaHardwareInterface]: Registering command interface: fr3_joint3 for command interface effort with index 2
+[ros2_control_node-4] [INFO] [1774501745.906853656] [FrankaHardwareInterface]: Registering command interface: fr3_joint4 for command interface position with index 3
+[ros2_control_node-4] [INFO] [1774501745.906860324] [FrankaHardwareInterface]: Registering command interface: fr3_joint4 for command interface velocity with index 3
+[ros2_control_node-4] [INFO] [1774501745.906866984] [FrankaHardwareInterface]: Registering command interface: fr3_joint4 for command interface effort with index 3
+[ros2_control_node-4] [INFO] [1774501745.906873727] [FrankaHardwareInterface]: Registering command interface: fr3_joint5 for command interface position with index 4
+[ros2_control_node-4] [INFO] [1774501745.906880383] [FrankaHardwareInterface]: Registering command interface: fr3_joint5 for command interface velocity with index 4
+[ros2_control_node-4] [INFO] [1774501745.906887535] [FrankaHardwareInterface]: Registering command interface: fr3_joint5 for command interface effort with index 4
+[ros2_control_node-4] [INFO] [1774501745.906894334] [FrankaHardwareInterface]: Registering command interface: fr3_joint6 for command interface position with index 5
+[ros2_control_node-4] [INFO] [1774501745.906901064] [FrankaHardwareInterface]: Registering command interface: fr3_joint6 for command interface velocity with index 5
+[ros2_control_node-4] [INFO] [1774501745.906907749] [FrankaHardwareInterface]: Registering command interface: fr3_joint6 for command interface effort with index 5
+[ros2_control_node-4] [INFO] [1774501745.906914580] [FrankaHardwareInterface]: Registering command interface: fr3_joint7 for command interface position with index 6
+[ros2_control_node-4] [INFO] [1774501745.906921235] [FrankaHardwareInterface]: Registering command interface: fr3_joint7 for command interface velocity with index 6
+[ros2_control_node-4] [INFO] [1774501745.906927898] [FrankaHardwareInterface]: Registering command interface: fr3_joint7 for command interface effort with index 6
+[ros2_control_node-4] [INFO] [1774501745.906934529] [FrankaHardwareInterface]: Register general purpose command interfaces
+[ros2_control_node-4] [INFO] [1774501745.906960243] [FrankaHardwareInterface]: Registering command interface: vx for command interface cartesian_velocity with index 0
+[ros2_control_node-4] [INFO] [1774501745.906970246] [FrankaHardwareInterface]: Registering command interface: vy for command interface cartesian_velocity with index 1
+[ros2_control_node-4] [INFO] [1774501745.906977489] [FrankaHardwareInterface]: Registering command interface: vz for command interface cartesian_velocity with index 2
+[ros2_control_node-4] [INFO] [1774501745.906984375] [FrankaHardwareInterface]: Registering command interface: wx for command interface cartesian_velocity with index 3
+[ros2_control_node-4] [INFO] [1774501745.906991533] [FrankaHardwareInterface]: Registering command interface: wy for command interface cartesian_velocity with index 4
+[ros2_control_node-4] [INFO] [1774501745.906997818] [FrankaHardwareInterface]: Registering command interface: wz for command interface cartesian_velocity with index 5
+[ros2_control_node-4] [INFO] [1774501745.907003312] [FrankaHardwareInterface]: Registering command interface: 0 for command interface cartesian_pose_command with index 0
+[ros2_control_node-4] [INFO] [1774501745.907011474] [FrankaHardwareInterface]: Registering command interface: 1 for command interface cartesian_pose_command with index 1
+[ros2_control_node-4] [INFO] [1774501745.907018945] [FrankaHardwareInterface]: Registering command interface: 2 for command interface cartesian_pose_command with index 2
+[ros2_control_node-4] [INFO] [1774501745.907027138] [FrankaHardwareInterface]: Registering command interface: 3 for command interface cartesian_pose_command with index 3
+[ros2_control_node-4] [INFO] [1774501745.907031972] [FrankaHardwareInterface]: Registering command interface: 4 for command interface cartesian_pose_command with index 4
+[ros2_control_node-4] [INFO] [1774501745.907038680] [FrankaHardwareInterface]: Registering command interface: 5 for command interface cartesian_pose_command with index 5
+[ros2_control_node-4] [INFO] [1774501745.907043382] [FrankaHardwareInterface]: Registering command interface: 6 for command interface cartesian_pose_command with index 6
+[ros2_control_node-4] [INFO] [1774501745.907048165] [FrankaHardwareInterface]: Registering command interface: 7 for command interface cartesian_pose_command with index 7
+[ros2_control_node-4] [INFO] [1774501745.907053009] [FrankaHardwareInterface]: Registering command interface: 8 for command interface cartesian_pose_command with index 8
+[ros2_control_node-4] [INFO] [1774501745.907057723] [FrankaHardwareInterface]: Registering command interface: 9 for command interface cartesian_pose_command with index 9
+[ros2_control_node-4] [INFO] [1774501745.907063078] [FrankaHardwareInterface]: Registering command interface: 10 for command interface cartesian_pose_command with index 10
+[ros2_control_node-4] [INFO] [1774501745.907069067] [FrankaHardwareInterface]: Registering command interface: 11 for command interface cartesian_pose_command with index 11
+[ros2_control_node-4] [INFO] [1774501745.907074421] [FrankaHardwareInterface]: Registering command interface: 12 for command interface cartesian_pose_command with index 12
+[ros2_control_node-4] [INFO] [1774501745.907079363] [FrankaHardwareInterface]: Registering command interface: 13 for command interface cartesian_pose_command with index 13
+[ros2_control_node-4] [INFO] [1774501745.907084999] [FrankaHardwareInterface]: Registering command interface: 14 for command interface cartesian_pose_command with index 14
+[ros2_control_node-4] [INFO] [1774501745.907091140] [FrankaHardwareInterface]: Registering command interface: 15 for command interface cartesian_pose_command with index 15
+[ros2_control_node-4] [INFO] [1774501745.907097779] [FrankaHardwareInterface]: Registering command interface: joint_3_position for command interface elbow_command with index 0
+[ros2_control_node-4] [INFO] [1774501745.907106089] [FrankaHardwareInterface]: Registering command interface: joint_4_sign for command interface elbow_command with index 1
+[ros2_control_node-4] [INFO] [1774501745.907220245] [resource_manager]: 'configure' hardware 'FrankaHardwareInterface' 
+[ros2_control_node-4] [INFO] [1774501745.907236009] [resource_manager]: Successful 'configure' of hardware 'FrankaHardwareInterface'
+[ros2_control_node-4] [INFO] [1774501745.907262122] [resource_manager]: 'activate' hardware 'FrankaHardwareInterface' 
+[ros2_control_node-4] [INFO] [1774501745.907471696] [FrankaHardwareInterface]: Started
+[ros2_control_node-4] [INFO] [1774501745.907484401] [resource_manager]: Successful 'activate' of hardware 'FrankaHardwareInterface'
+[move_group-3] [INFO] [1774501745.912794969] [moveit.plugins.moveit_simple_controller_manager]: Added FollowJointTrajectory controller for fr3_arm_controller
+[move_group-3] [INFO] [1774501745.912838108] [moveit.plugins.moveit_simple_controller_manager]: Max effort set to 0.0
+[ros2_control_node-4] [INFO] [1774501745.914796450] [controller_manager]: update rate is 1000 Hz
+[ros2_control_node-4] [INFO] [1774501745.914851791] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[ros2_control_node-4] [WARN] [1774501745.914993073] [controller_manager]: No real-time kernel detected on this system. See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[move_group-3] [INFO] [1774501745.915143377] [moveit.plugins.moveit_simple_controller_manager]: Added GripperCommand controller for fr3_gripper
+[move_group-3] [INFO] [1774501745.915280274] [moveit.plugins.moveit_simple_controller_manager]: Returned 2 controllers in list
+[move_group-3] [INFO] [1774501745.915304543] [moveit.plugins.moveit_simple_controller_manager]: Returned 2 controllers in list
+[move_group-3] [INFO] [1774501745.915868463] [moveit_ros.trajectory_execution_manager]: Trajectory execution is managing controllers
+[move_group-3] [INFO] [1774501745.915887706] [move_group.move_group]: MoveGroup debug mode is ON
+[move_group-3] [INFO] [1774501745.938397429] [move_group.move_group]: 
+[move_group-3] 
+[move_group-3] ********************************************************
+[move_group-3] * MoveGroup using: 
+[move_group-3] *     - ApplyPlanningSceneService
+[move_group-3] *     - ClearOctomapService
+[move_group-3] *     - CartesianPathService
+[move_group-3] *     - ExecuteTrajectoryAction
+[move_group-3] *     - GetPlanningSceneService
+[move_group-3] *     - KinematicsService
+[move_group-3] *     - MoveAction
+[move_group-3] *     - MotionPlanService
+[move_group-3] *     - QueryPlannersService
+[move_group-3] *     - StateValidationService
+[move_group-3] ********************************************************
+[move_group-3] 
+[move_group-3] [INFO] [1774501745.938447172] [moveit_move_group_capabilities_base.move_group_context]: MoveGroup context using planning plugin ompl_interface/OMPLPlanner
+[move_group-3] [INFO] [1774501745.938460659] [moveit_move_group_capabilities_base.move_group_context]: MoveGroup context initialization complete
+[move_group-3] Loading 'move_group/ApplyPlanningSceneService'...
+[move_group-3] Loading 'move_group/ClearOctomapService'...
+[move_group-3] Loading 'move_group/MoveGroupCartesianPathService'...
+[move_group-3] Loading 'move_group/MoveGroupExecuteTrajectoryAction'...
+[move_group-3] Loading 'move_group/MoveGroupGetPlanningSceneService'...
+[move_group-3] Loading 'move_group/MoveGroupKinematicsService'...
+[move_group-3] Loading 'move_group/MoveGroupMoveAction'...
+[move_group-3] Loading 'move_group/MoveGroupPlanService'...
+[move_group-3] Loading 'move_group/MoveGroupQueryPlannersService'...
+[move_group-3] Loading 'move_group/MoveGroupStateValidationService'...
+[move_group-3] 
+[move_group-3] You can start planning now!
+[move_group-3] 
+[ros2_control_node-4] [INFO] [1774501746.290318943] [controller_manager]: Loading controller 'franka_robot_state_broadcaster'
+[spawner-6] [INFO] [1774501746.334627508] [spawner_franka_robot_state_broadcaster]: Loaded franka_robot_state_broadcaster
+[ros2_control_node-4] [INFO] [1774501746.335745894] [controller_manager]: Configuring controller 'franka_robot_state_broadcaster'
+[joint_state_publisher-5] [INFO] [1774501746.384995161] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+[spawner-6] [INFO] [1774501746.393986225] [spawner_franka_robot_state_broadcaster]: Configured and activated franka_robot_state_broadcaster
+[rviz2-1] [INFO] [1774501746.475548899] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1774501746.475737698] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [spawner-6]: process has finished cleanly [pid 8223]
+[rviz2-1] [INFO] [1774501746.594309505] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] Warning: class_loader.impl: SEVERE WARNING!!! A namespace collision has occurred with plugin factory for class rviz_default_plugins::displays::InteractiveMarkerDisplay. New factory will OVERWRITE existing one. This situation occurs when libraries containing plugins are directly linked against an executable (the one running right now generating this message). Please separate plugins out into their own library or just don't link against the library and use either class_loader::ClassLoader/MultiLibraryClassLoader to open.
+[rviz2-1]          at line 253 in /opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp
+[rviz2-1] [INFO] [1774501746.810664625] [moveit_rdf_loader.rdf_loader]: Loaded robot model in 0.0266314 seconds
+[rviz2-1] [INFO] [1774501746.810718397] [moveit_robot_model.robot_model]: Loading robot model 'fr3'...
+[ros2_control_node-4] [INFO] [1774501747.765446093] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ros2-9] [INFO] [1774501747.791090986] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2_control_node-4] [INFO] [1774501747.792198266] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+[ros2_control_node-4] [INFO] [1774501747.792272799] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ros2-9] [INFO] [1774501747.799020037] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[INFO] [ros2-9]: process has finished cleanly [pid 8229]
+[ros2_control_node-4] [INFO] [1774501748.115725971] [controller_manager]: Loading controller 'fr3_arm_controller'
+[ros2_control_node-4] [WARN] [1774501748.131659890] [fr3_arm_controller]: [Deprecated]: "allow_nonzero_velocity_at_trajectory_end" is set to true. The default behavior will change to false.
+[ros2-8] [INFO] [1774501748.149553689] [spawner_fr3_arm_controller]: Loaded fr3_arm_controller
+[ros2_control_node-4] [INFO] [1774501748.150653375] [controller_manager]: Configuring controller 'fr3_arm_controller'
+[ros2_control_node-4] [INFO] [1774501748.150822666] [fr3_arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[ros2_control_node-4] [WARN] [1774501748.150860921] [fr3_arm_controller]: 'ff_velocity_scale' parameters is not defined under 'gains.<joint_name>.' structure. Maybe you are using deprecated format 'ff_velocity_scale/<joint_name>'!
+[ros2_control_node-4] [WARN] [1774501748.150999092] [fr3_arm_controller]: 'ff_velocity_scale' parameters is not defined under 'gains.<joint_name>.' structure. Maybe you are using deprecated format 'ff_velocity_scale/<joint_name>'!
+[ros2_control_node-4] [WARN] [1774501748.151095050] [fr3_arm_controller]: 'ff_velocity_scale' parameters is not defined under 'gains.<joint_name>.' structure. Maybe you are using deprecated format 'ff_velocity_scale/<joint_name>'!
+[ros2_control_node-4] [WARN] [1774501748.151177141] [fr3_arm_controller]: 'ff_velocity_scale' parameters is not defined under 'gains.<joint_name>.' structure. Maybe you are using deprecated format 'ff_velocity_scale/<joint_name>'!
+[ros2_control_node-4] [WARN] [1774501748.151263877] [fr3_arm_controller]: 'ff_velocity_scale' parameters is not defined under 'gains.<joint_name>.' structure. Maybe you are using deprecated format 'ff_velocity_scale/<joint_name>'!
+[ros2_control_node-4] [WARN] [1774501748.151356835] [fr3_arm_controller]: 'ff_velocity_scale' parameters is not defined under 'gains.<joint_name>.' structure. Maybe you are using deprecated format 'ff_velocity_scale/<joint_name>'!
+[ros2_control_node-4] [WARN] [1774501748.151456544] [fr3_arm_controller]: 'ff_velocity_scale' parameters is not defined under 'gains.<joint_name>.' structure. Maybe you are using deprecated format 'ff_velocity_scale/<joint_name>'!
+[ros2_control_node-4] [INFO] [1774501748.151564064] [fr3_arm_controller]: Command interfaces are [effort] and state interfaces are [position velocity].
+[ros2_control_node-4] [INFO] [1774501748.151609375] [fr3_arm_controller]: Using 'splines' interpolation method.
+[ros2_control_node-4] [INFO] [1774501748.152593940] [fr3_arm_controller]: Controller state will be published at 50.00 Hz.
+[ros2_control_node-4] [INFO] [1774501748.154292636] [fr3_arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[ros2-8] [INFO] [1774501748.164207868] [spawner_fr3_arm_controller]: Configured and activated fr3_arm_controller
+[INFO] [ros2-8]: process has finished cleanly [pid 8227]
+[rviz2-1] [ERROR] [1774501750.352642998] [moveit_ros_visualization.motion_planning_frame]: Action server: /recognize_objects not available
+[rviz2-1] [INFO] [1774501750.416388948] [moveit_rdf_loader.rdf_loader]: Loaded robot model in 0.0076275 seconds
+[rviz2-1] [INFO] [1774501750.416442183] [moveit_robot_model.robot_model]: Loading robot model 'fr3'...
+[rviz2-1] [INFO] [1774501750.458363374] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Starting planning scene monitor
+[rviz2-1] [INFO] [1774501750.458851548] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to '/monitored_planning_scene'
+[ros2_control_node-4] terminate called after throwing an instance of 'franka::ControlException'
+[ros2_control_node-4]   what():  libfranka: Move command aborted: motion aborted by reflex! ["communication_constraints_violation"]
+[ros2_control_node-4] Stack trace (most recent call last) in thread 8305:
+[ros2_control_node-4] #19   Object "", at 0xffffffffffffffff, in 
+[ros2_control_node-4] #18   Source "../sysdeps/unix/sysv/linux/x86_64/clone3.S", line 81, in __clone3 [0x7f85886fd8bf]
+[ros2_control_node-4] #17   Source "./nptl/pthread_create.c", line 442, in start_thread [0x7f858866bac2]
+[ros2_control_node-4] #16   Object "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.32", at 0x7f8588ce067e, in 
+[ros2_control_node-4] #15   Object "/opt/ros/humble/lib/controller_manager/ros2_control_node", at 0x55f75665708d, in 
+[ros2_control_node-4] #14   Object "/opt/ros/humble/lib/libcontroller_manager.so", at 0x7f8589368574, in controller_manager::ControllerManager::read(rclcpp::Time const&, rclcpp::Duration const&)
+[ros2_control_node-4] #13   Object "/opt/ros/humble/lib/libhardware_interface.so", at 0x7f8588b0fc7c, in hardware_interface::ResourceManager::read(rclcpp::Time const&, rclcpp::Duration const&)
+[ros2_control_node-4] #12   Object "/opt/ros/humble/lib/libhardware_interface.so", at 0x7f8588b2d4cf, in hardware_interface::System::read(rclcpp::Time const&, rclcpp::Duration const&)
+[ros2_control_node-4] #11   Object "/opt/ros/humble/franka/franka_hardware/lib/libfranka_hardware.so", at 0x7f8581638701, in franka_hardware::FrankaHardwareInterface::read(rclcpp::Time const&, rclcpp::Duration const&)
+[ros2_control_node-4] #10   Object "/opt/ros/humble/franka/franka_hardware/lib/libfranka_hardware.so", at 0x7f8581665618, in franka_hardware::Robot::readOnce()
+[ros2_control_node-4] #9    Object "/opt/ros/humble/franka/franka_hardware/lib/libfranka_hardware.so", at 0x7f8581664a3f, in franka_hardware::Robot::readOnceActiveControl()
+[ros2_control_node-4] #8    Object "/opt/ros/humble/lib/x86_64-linux-gnu/libfranka.so.0.15.0", at 0x7f858153951e, in franka::ActiveControl::readOnce()
+[ros2_control_node-4] #7    Object "/opt/ros/humble/lib/x86_64-linux-gnu/libfranka.so.0.15.0", at 0x7f858152ae69, in 
+[ros2_control_node-4] #6    Object "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.32", at 0x7f8588cb21b3, in __cxa_throw
+[ros2_control_node-4] #5    Object "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.32", at 0x7f8588cb1f70, in std::terminate()
+[ros2_control_node-4] #4    Object "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.32", at 0x7f8588cb1f05, in 
+[ros2_control_node-4] #3    Object "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.32", at 0x7f8588ca0645, in 
+[ros2_control_node-4] #2    Source "./stdlib/abort.c", line 79, in abort [0x7f85885ff7f2]
+[ros2_control_node-4] #1    Source "../sysdeps/posix/raise.c", line 26, in raise [0x7f8588619475]
+[ros2_control_node-4] #0  | Source "./nptl/pthread_kill.c", line 89, in __pthread_kill_internal
+[ros2_control_node-4]     | Source "./nptl/pthread_kill.c", line 78, in __pthread_kill_implementation
+[ros2_control_node-4]       Source "./nptl/pthread_kill.c", line 44, in __pthread_kill [0x7f858866d9fc]
+[ros2_control_node-4] Aborted (Signal sent by tkill() 8219 1007)
+[ERROR] [ros2_control_node-4]: process has died [pid 8219, exit code -6, cmd '/opt/ros/humble/lib/controller_manager/ros2_control_node --ros-args -r __ns:=/ --params-file /tmp/launch_params_b5hao8v1 --params-file /opt/ros/humble/franka/franka_fr3_moveit_config/share/franka_fr3_moveit_config/config/fr3_ros_controllers.yaml -r joint_states:=franka/joint_states'].
+[INFO] [launch]: process[ros2_control_node-4] was required: shutting down launched system
+[INFO] [franka_gripper_node-7]: sending signal 'SIGINT' to process[franka_gripper_node-7]
+[INFO] [joint_state_publisher-5]: sending signal 'SIGINT' to process[joint_state_publisher-5]
+[INFO] [move_group-3]: sending signal 'SIGINT' to process[move_group-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [rviz2-1]: sending signal 'SIGINT' to process[rviz2-1]
+[franka_gripper_node-7] [INFO] [1774501787.580970913] [rclcpp]: signal_handler(signum=2)
+[move_group-3] [INFO] [1774501787.583103030] [rclcpp]: signal_handler(signum=2)
+[robot_state_publisher-2] [INFO] [1774501787.584331157] [rclcpp]: signal_handler(signum=2)
+[rviz2-1] [INFO] [1774501787.585508735] [rclcpp]: signal_handler(signum=2)
+[move_group-3] [INFO] [1774501787.615682387] [moveit.ros_planning_interface.moveit_cpp]: Deleting MoveItCpp
+[move_group-3] [INFO] [1774501787.616734847] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Stopped publishing maintained planning scene.
+[move_group-3] [INFO] [1774501787.618224236] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Stopping world geometry monitor
+[move_group-3] [INFO] [1774501787.618970743] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Stopping planning scene monitor
+[move_group-3] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+[move_group-3]          at line 127 in ./src/class_loader.cpp
+[rviz2-1] [INFO] [1774501787.659474333] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Stopping planning scene monitor
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 8215]
+[INFO] [joint_state_publisher-5]: process has finished cleanly [pid 8221]
+[INFO] [franka_gripper_node-7]: process has finished cleanly [pid 8225]
+[move_group-3] Stack trace (most recent call last):
+[move_group-3] #16   Object "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2", at 0xffffffffffffffff, in 
+[move_group-3] #15   Object "/opt/ros/humble/lib/moveit_ros_move_group/move_group", at 0x560c92ec3724, in 
+[move_group-3] #14   Source "../csu/libc-start.c", line 392, in __libc_start_main_impl [0x7f1125c00e3f]
+[move_group-3] #13   Source "../sysdeps/nptl/libc_start_call_main.h", line 58, in __libc_start_call_main [0x7f1125c00d8f]
+[move_group-3] #12   Object "/opt/ros/humble/lib/moveit_ros_move_group/move_group", at 0x560c92ec265b, in 
+[move_group-3] #11   Object "/opt/ros/humble/lib/moveit_ros_move_group/move_group", at 0x560c92ec4709, in 
+[move_group-3] #10   Object "/opt/ros/humble/lib/libmoveit_cpp.so.2.5.9", at 0x7f1126ca7876, in moveit_cpp::MoveItCpp::~MoveItCpp()
+[move_group-3] #9    Object "/opt/ros/humble/lib/libmoveit_cpp.so.2.5.9", at 0x7f1126ca5ba9, in 
+[move_group-3] #8    Object "/opt/ros/humble/lib/libmoveit_trajectory_execution_manager.so.2.5.9", at 0x7f1125b64495, in trajectory_execution_manager::TrajectoryExecutionManager::~TrajectoryExecutionManager()
+[move_group-3] #7    Object "/opt/ros/humble/lib/libmoveit_trajectory_execution_manager.so.2.5.9", at 0x7f1125b773a9, in 
+[move_group-3] #6    Object "/opt/ros/humble/lib/librclcpp.so", at 0x7f1126905eec, in rclcpp::Node::~Node()
+[move_group-3] #5    Object "/opt/ros/humble/lib/librclcpp.so", at 0x7f1126905e8e, in rclcpp::Node::~Node()
+[move_group-3] #4    Object "/opt/ros/humble/lib/librclcpp.so", at 0x7f11268e0ee9, in 
+[move_group-3] #3    Object "/opt/ros/humble/lib/librclcpp.so", at 0x7f112690f539, in 
+[move_group-3] #2    Object "/opt/ros/humble/lib/librclcpp.so", at 0x7f112690f480, in rclcpp::node_interfaces::NodeBase::~NodeBase()
+[move_group-3] #1    Object "/opt/ros/humble/lib/librclcpp.so", at 0x7f11268e0ee9, in 
+[move_group-3] #0    Object "/opt/ros/humble/lib/librclcpp.so", at 0x7f11268e5da1, in rclcpp::CallbackGroup::~CallbackGroup()
+[move_group-3] Segmentation fault (Address not mapped to object [0x7f10feeb2798])
+[ERROR] [move_group-3]: process[move_group-3] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [rviz2-1]: process[rviz2-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [move_group-3]: sending signal 'SIGTERM' to process[move_group-3]
+[INFO] [rviz2-1]: sending signal 'SIGTERM' to process[rviz2-1]
+[ERROR] [rviz2-1]: process has died [pid 8213, exit code -11, cmd '/opt/ros/humble/lib/rviz2/rviz2 -d /opt/ros/humble/franka/franka_fr3_moveit_config/share/franka_fr3_moveit_config/rviz/moveit.rviz --ros-args -r __node:=rviz2 --params-file /tmp/launch_params_kkqu4mp_ --params-file /tmp/launch_params_f9yg4bgb --params-file /tmp/launch_params_ylnmnmub --params-file /tmp/launch_params_j527wz3n'].
+[ERROR] [move_group-3]: process has died [pid 8217, exit code -11, cmd '/opt/ros/humble/lib/moveit_ros_move_group/move_group --ros-args -r __ns:=/ --params-file /tmp/launch_params_057nd0nj --params-file /tmp/launch_params_bcjb72ef --params-file /tmp/launch_params_tm93sg42 --params-file /tmp/launch_params_h6v7p0a2 --params-file /tmp/launch_params_96fkzm_6 --params-file /tmp/launch_params_whgbq0sj --params-file /tmp/launch_params_rjtzg7ge'].
+[move_group-3] 
+xzl@XY-2-2080TI:/home/data/xzl/anygrasp_sdk$ 
+
+1. 这条报错到底在说什么？
+核心在这一行（你 bug.txt 里 206–207 行）：
+
+libfranka: Move command aborted: motion aborted by reflex! ["communication_constraints_violation"]
+含义是：机器人控制器和 PC 之间的实时通信没有满足 Franka 的约束（时间连续性、延迟/抖动、丢包等），安全策略触发了 Reflex，运动被中止。
+ros2_control_node 里读硬件时抛异常，进程直接 abort (-6)，launch 里把它标成 required，所以整栈一起被关掉——后面 move_group / rviz 的 segfault 多半是异常退出时的连带问题，不是第一原因。
+
+2. 为什么「第一次容易挂、第二次能稳一阵、久了又频繁、跑抓取几秒就断」？
+这些现象都和 「通信质量 + 本机实时性」随时间/负载变化 一致，而不是单一软件 bug：
+
+现象	合理解释
+第一次 launch 约 1 分钟挂	刚上电/刚建链时，网卡、交换机、ARP、驱动、控制器状态还在稳定；或第一次建 TCP 控制会话时抖动更大，容易触发 reflex。
+第二次能稳几十分钟	链路已稳定、缓存/会话已建立，看起来就「正常」。
+用久了越来越频繁	常见于：网卡/交换机发热、CPU 因负载升温降频、USB 相机/推理占满 CPU/GPU 导致 控制循环抖动、网线/接口接触变差等。
+一跑 launch_grasp.sh 立刻断	你的节点会加载 GroundingDINO/SAM、CUDA 等，整机负载和 PCIe/USB 带宽陡增，若和 Franka 控制同机，很容易把 实时性 拉垮，reflex 马上触发。
+你日志里还有：No real-time kernel detected——没有 RT 内核时，Linux 对 1kHz 级控制更敏感，负载一高就更容易违反通信约束。
+
+3. 怎么解决（按优先级）
+A. 网络（最重要，占 80% 这类问题）
+
+控制口用独立网线：PC ↔ Franka 直连或专用交换机端口，不要和办公网、大流量设备混用。
+禁止 Wi‑Fi 走控制；若必须经交换机，用千兆 + 短网线 + 好线。
+PC 上：固定 IP、关省电（网卡「允许计算机关闭此设备以节约电源」关掉）。
+在官方文档建议下做 带宽/延迟/抖动 测试（Franka 文档 Troubleshooting 里有通信测试思路）。
+B. 实时性与负载
+
+能装则装 PREEMPT_RT 或至少给 ros2_control 相关进程 CPU 隔离 / 提高优先级（按你们运维规范来）。
+推理（AnyGrasp / VLM）和 Franka ros2_control 尽量分机：同一台机子时，抓取脚本一跑就满载，极易诱发该 reflex。
+关闭不必要的省电：CPU performance governor、BIOS 里与 C-state 相关的激进省电（按机器文档操作）。
+C. 软件版本
+
+机器人固件 / Desk 与 libfranka 版本要匹配官方矩阵；混用旧 libfranka 和新固件有时会放大通信问题。
+D. 机器人侧
+
+若之前 reflex 很多，在 Franka Desk 里确认无报警、需 解锁/确认 等按官方流程来。
+异常中止后重新 launch 前，确认 Desk 里状态正常。
+E. 你 log 里其它行
+
+No 3D sensor plugin(s) defined for octomap：只是 Octomap 没配深度，不会导致这条 reflex。
+communication_constraints_violation 才是 ros2_control_node 退出的直接原因。
+4. 和你自己的工程怎么对齐？
+bash launch_grasp.sh：若和 moveit.launch 同机，建议把 推理放到另一进程/另一台机（或先 --dry-run 验证 TF，再单独测真机），避免一启动就 GPU+CPU 打满。
+若已按前文改过 TF 兜底，根因仍是控制进程挂了——TF 失败是果，要先稳住 Franka 通信与实时性。
+一句话：这是 Franka 在告诉你 「PC ↔ 机器人之间的实时通信不达标」；第一次易现、久跑变差、一跑重任务就断，都符合 网络 + 负载 + 非 RT 系统 的组合效应。按上面 网络与负载 两项先做，通常改善最明显。
+
+如果你愿意补充三点信息，我可以把建议再收窄到具体操作清单：PC 与机械臂是直连还是经交换机、网线长度、是否同机跑 GPU 推理、以及 libfranka 与固件版本号。

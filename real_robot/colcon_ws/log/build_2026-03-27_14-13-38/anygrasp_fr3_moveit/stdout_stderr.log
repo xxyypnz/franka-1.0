@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating anygrasp_fr3_moveit.egg-info
+writing anygrasp_fr3_moveit.egg-info/PKG-INFO
+writing dependency_links to anygrasp_fr3_moveit.egg-info/dependency_links.txt
+writing requirements to anygrasp_fr3_moveit.egg-info/requires.txt
+writing top-level names to anygrasp_fr3_moveit.egg-info/top_level.txt
+writing manifest file 'anygrasp_fr3_moveit.egg-info/SOURCES.txt'
+reading manifest file 'anygrasp_fr3_moveit.egg-info/SOURCES.txt'
+writing manifest file 'anygrasp_fr3_moveit.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/lib/python3.10/site-packages/anygrasp-fr3-moveit.egg-link (link to .)
+
+Installed /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit
+running symlink_data
+creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share
+creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/ament_index
+creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/ament_index/resource_index
+creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/ament_index/resource_index/packages
+symbolically linking /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/resource/anygrasp_fr3_moveit -> /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/ament_index/resource_index/packages
+creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/anygrasp_fr3_moveit
+symbolically linking /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/package.xml -> /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/anygrasp_fr3_moveit
+creating /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/anygrasp_fr3_moveit/launch
+symbolically linking /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/build/anygrasp_fr3_moveit/launch/moveit_user_flange.launch.py -> /home/data/xzl/anygrasp_sdk/real_robot/colcon_ws/install/anygrasp_fr3_moveit/share/anygrasp_fr3_moveit/launch
